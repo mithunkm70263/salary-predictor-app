@@ -1,0 +1,7 @@
+# Ignore large dataset CSV files
+*.csv
+
+# Python cache & virtual environments
+__pycache__/
+.venv/
+.DS_Store
